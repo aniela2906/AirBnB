@@ -1,0 +1,50 @@
+{
+  "sampling": {
+    "timestamp_utc": "2026-10-22T23:29:58+00:00",
+    "python": "3.12.7",
+    "pandas": "3.1.0",
+    "input_file": "listings_detailed.csv",
+    "input_sha256": "a00bb3f93247b7399d6b790166110c37581de96392081c887657399543e7a2fa",
+    "seed": 42,
+    "n_per_group": 150,
+    "n_shared_total": 50,
+    "n_annotators": 4,
+    "n_reserve_per_group": 40,
+    "max_per_host_requested": 2,
+    "max_per_host_used": {
+      "single": 2,
+      "2-5": 2,
+      "6+": 3
+    },
+    "room_types": null,
+    "eligible_pool": {
+      "single": {
+        "listings": 19889,
+        "hosts": 19889
+      },
+      "2-5": {
+        "listings": 2048,
+        "hosts": 920
+      },
+      "6+": {
+        "listings": 907,
+        "hosts": 68
+      }
+    },
+    "sample_ids_sha256": "464ffe24489d05778a7658bf736188ea07637311932ccb0a18945b46ec27d161"
+  },
+  "finalize": {
+    "timestamp_utc": "2026-10-23T00:38:09+00:00",
+    "python": "3.12.7",
+    "pandas": "3.1.0",
+    "photo_mode": "browser",
+    "min_photos": 3,
+    "n_replaced": 24,
+    "replaced_per_group": {
+      "single": 4,
+      "2-5": 8,
+      "6+": 12
+    },
+    "final_ids_sha256": "83c21adaa5678e77c79bf66a401c2053036c53834453b4afcc28a396fe044f84"
+  }
+}
