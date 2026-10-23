@@ -29,7 +29,7 @@ python -m venv .venv && .venv\Scripts\activate        # Linux/macOS: source .ven
 pip install -r requirements.txt
 playwright install chromium                          # only for PHOTO_MODE = "browser"
 ```
-Download **`listings.csv.gz`** (the *detailed* file) for Copenhagen from <[https://insideairbnb.com/get-the-data/](https://web.archive.org/web/20261023012850/https://insideairbnb.com/get-the-data/)>,
+Download **`listings.csv.gz`** (the *detailed* file) for Copenhagen from <https://insideairbnb.com/get-the-data/>,
 unzip it and save it as `listings_detailed.csv` in the data folder (`DATA_DIR` in `config.py`, or set the
 environment variable `AIRBNB_DATA_DIR`). Use one single scrape for everything.
 
