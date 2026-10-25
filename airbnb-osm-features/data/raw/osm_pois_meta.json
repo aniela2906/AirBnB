@@ -1,0 +1,32 @@
+{
+  "retrieved_utc": "2026-10-25T09:37:07+00:00",
+  "osm_snapshot_date": null,
+  "osmnx_version": "2.1.1",
+  "tags": {
+    "amenity": [
+      "restaurant",
+      "cafe",
+      "bar",
+      "pub"
+    ],
+    "tourism": [
+      "attraction",
+      "museum",
+      "gallery",
+      "zoo",
+      "aquarium",
+      "theme_park"
+    ],
+    "railway": [
+      "station",
+      "halt"
+    ]
+  },
+  "bbox_wgs84": [
+    12.415914375647645,
+    55.59513376802232,
+    12.680400887885332,
+    55.75435975708598
+  ],
+  "n_pois": 2909
+}
