@@ -9,7 +9,7 @@
 
 ```text
 ├── EDA/
-│   └── Exploratory data analysis
+│   └── Exploratory data analysis 
 │
 ├── airbnb-osm-features/
 │   └── OpenStreetMap features collection for sampled listings (from sampling_&_photo_pipeline)
@@ -17,7 +17,7 @@
 ├── sampling_&_photo_pipeline/
 │   └── Listing sampling and photo collection pipeline
 │
-├── listings_raw.csv
+├── listings_detailed.csv
 │   └── Raw Airbnb listing dataset **TO BE DELETED FROM HERE**
 │
 └── README.md
