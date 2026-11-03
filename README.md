@@ -14,6 +14,9 @@
 ├── airbnb-osm-features/
 │   └── OpenStreetMap features collection for sampled listings (from sampling_&_photo_pipeline)
 │
+├── annotation_files/
+│   └── Annotation files with annotation guide
+│
 ├── sampling_&_photo_pipeline/
 │   └── Listing sampling and photo collection pipeline
 │
