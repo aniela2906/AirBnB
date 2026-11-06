@@ -41,10 +41,10 @@ from annotation_common import (CONF_LEVELS, CSV_SEP, EVIDENCE_CONFIDENCE, EVIDEN
 # CONFIG
 # =============================================================================
 ANNOTATION_FILES = {
-    "A1": "annotation_A1_recoded.xlsx",
-    "A2": "annotation_A2_recoded.xlsx",
-    "A3": "annotation_A3_recoded.xlsx",
-    "A4": "annotation_A4_1_recoded.xlsx",
+    "A1": "annotation_A1.xlsx",
+    "A2": "annotation_A2.xlsx",
+    "A3": "annotation_A3.xlsx",
+    "A4": "annotation_A4.xlsx",
 }
 SHARED_IDS_FILE = "final_sample_ids.csv"
 
