@@ -9,7 +9,7 @@ each of the four annotators gave to the 50 pictures they ALL labelled. Nothing e
 HEADLINE (weighted): Fleiss' kappa and Krippendorff's alpha with partial credit
     lived_in vs commercial ............................ full disagreement (1.0)
     ambiguous_evidence vs lived_in / commercial ....... AMBIGUOUS_PENALTY (0.5)
-    insufficient_evidence vs any other label .......... INSUFFICIENT_PENALTY (1.0)
+    insufficient_evidence vs any other label .......... INSUFFICIENT_PENALTY (0.5)
     (insufficient_evidence is a separate label, not part of the lived_in-commercial scale)
 REFERENCE: the same two metrics unweighted (every disagreement counts fully).
 DIAGNOSTICS that show where the disagreement comes from:
@@ -47,7 +47,7 @@ from annotation_common import (AMBIGUOUS, CONF_LEVELS, EVIDENCE_CONFIDENCE, EVID
 # =============================================================================
 # Weighted agreement: how much of a disagreement counts (0 = agreement, 1 = full disagreement).
 AMBIGUOUS_PENALTY = 0.5      # ambiguous_evidence vs lived_in / commercial
-INSUFFICIENT_PENALTY = 1.0   # insufficient_evidence vs every other label
+INSUFFICIENT_PENALTY = 0.5   # insufficient_evidence vs every other label
 # (ambiguous penalty, insufficient penalty) pairs shown in the sensitivity table; (1.0, 1.0) = unweighted
 SENSITIVITY = [(0.25, 1.0), (0.5, 1.0), (0.75, 1.0), (1.0, 1.0), (0.5, 0.75), (0.5, 0.5)]
 N_BOOT = 5000  # bootstrap resamples for confidence intervals

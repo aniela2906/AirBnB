@@ -140,7 +140,7 @@ def load_data(data_dir, annotations_dir):
     meta = shared[["id", "listing_url", "host_group", "is_shared"]]
     merged = merged.merge(meta, on="id", how="left", validate="many_to_one")
     merged["note_category"] = merged["notes"].map(categorize_note)
-    merged = merged.sort_values(["id", "annotator"], key=lambda s: s.astype(int) if s.name == "id" else s)
+    merged = merged.sort_values(["id", "annotator"], key=lambda s: s.map(int).astype("object") if s.name == "id" else s)
     merged = merged[["id", "annotator", "label", "confidence", "notes", "note_category",
                      "host_group", "is_shared", "listing_url"]].reset_index(drop=True)
     print("\n  Label counts (600 annotations):", merged["label"].value_counts().reindex(LABELS).to_dict())
@@ -203,7 +203,7 @@ def build_consensus(merged, L, C):
             "decision_rule": rule,
         })
         out.append(rec)
-    cons = pd.DataFrame(out).sort_values("id", key=lambda s: s.astype(int)).reset_index(drop=True)
+    cons = pd.DataFrame(out).sort_values("id", key=lambda s: s.map(int).astype("object")).reset_index(drop=True)
     cons["n_votes_for_final"] = cons["n_votes_for_final"].astype("Int64")
 
     print("  Vote patterns (4 = unanimous):")
@@ -264,7 +264,7 @@ def build_final_dataset(merged, cons):
         "hotel_hostel_tag": cons["id"].isin(hotel_ids),
     })
     final = pd.concat([singles_out, cons_out], ignore_index=True)
-    final = final.sort_values("id", key=lambda s: s.astype(int)).reset_index(drop=True)
+    final = final.sort_values("id", key=lambda s: s.map(int).astype("object")).reset_index(drop=True)
     check(len(final) == 450 and final["id"].is_unique, "final dataset: 450 unique pictures")
     n_lab = int(final["label_final"].notna().sum())
     check(450 - n_lab == int(cons["label_final"].isna().sum()), f"{n_lab} pictures have a final label; the rest are shared pictures without a winner")
