@@ -35,7 +35,7 @@ id,listing_url,host_group,source,label_final,confidence_final,decision_rule,n_vo
 17790822,https://www.airbnb.com/rooms/17790822,single,consensus_of_4,lived_in,2.5,unanimous,4,1.0,False
 17803617,https://www.airbnb.com/rooms/17803617,single,single_annotator,insufficient_evidence,3.0,single_annotator,,,False
 18005659,https://www.airbnb.com/rooms/18005659,single,single_annotator,lived_in,3.0,single_annotator,,,False
-18466531,https://www.airbnb.com/rooms/18466531,single,consensus_of_4,lived_in,2.6666666666666665,majority_3of4,3,0.75,False
+18466531,https://www.airbnb.com/rooms/18466531,single,consensus_of_4,lived_in,2.5,unanimous,4,1.0,False
 18504919,https://www.airbnb.com/rooms/18504919,2-5,single_annotator,lived_in,3.0,single_annotator,,,False
 18806651,https://www.airbnb.com/rooms/18806651,2-5,single_annotator,lived_in,2.0,single_annotator,,,False
 18918739,https://www.airbnb.com/rooms/18918739,6+,single_annotator,commercial,3.0,single_annotator,,,True
@@ -195,7 +195,7 @@ id,listing_url,host_group,source,label_final,confidence_final,decision_rule,n_vo
 840449754472293778,https://www.airbnb.com/rooms/840449754472293778,6+,consensus_of_4,commercial,3.0,unanimous,4,1.0,False
 843275314483553412,https://www.airbnb.com/rooms/843275314483553412,2-5,single_annotator,ambiguous_evidence,3.0,single_annotator,,,False
 844747755852691896,https://www.airbnb.com/rooms/844747755852691896,2-5,single_annotator,ambiguous_evidence,3.0,single_annotator,,,False
-844977041953954960,https://www.airbnb.com/rooms/844977041953954960,single,consensus_of_4,lived_in,1.6666666666666667,majority_3of4,3,0.75,False
+844977041953954960,https://www.airbnb.com/rooms/844977041953954960,single,consensus_of_4,lived_in,1.75,unanimous,4,1.0,False
 846968973387858495,https://www.airbnb.com/rooms/846968973387858495,6+,single_annotator,commercial,3.0,single_annotator,,,False
 849086924367274841,https://www.airbnb.com/rooms/849086924367274841,single,single_annotator,insufficient_evidence,3.0,single_annotator,,,False
 851924441951321624,https://www.airbnb.com/rooms/851924441951321624,6+,single_annotator,commercial,1.0,single_annotator,,,False
@@ -317,7 +317,7 @@ id,listing_url,host_group,source,label_final,confidence_final,decision_rule,n_vo
 1407065732980373677,https://www.airbnb.com/rooms/1407065732980373677,single,single_annotator,commercial,3.0,single_annotator,,,False
 1407313611582220559,https://www.airbnb.com/rooms/1407313611582220559,2-5,single_annotator,commercial,3.0,single_annotator,,,False
 1408729474566890669,https://www.airbnb.com/rooms/1408729474566890669,2-5,single_annotator,insufficient_evidence,3.0,single_annotator,,,False
-1412445084979341229,https://www.airbnb.com/rooms/1412445084979341229,2-5,consensus_of_4,,,unresolved_tie,,,False
+1412445084979341229,https://www.airbnb.com/rooms/1412445084979341229,2-5,consensus_of_4,lived_in,2.3333333333333335,majority_3of4,3,0.75,False
 1414334218234551172,https://www.airbnb.com/rooms/1414334218234551172,2-5,single_annotator,insufficient_evidence,3.0,single_annotator,,,False
 1414463955896116488,https://www.airbnb.com/rooms/1414463955896116488,single,single_annotator,lived_in,3.0,single_annotator,,,False
 1418314323891730328,https://www.airbnb.com/rooms/1418314323891730328,2-5,single_annotator,ambiguous_evidence,3.0,single_annotator,,,False
@@ -368,7 +368,7 @@ id,listing_url,host_group,source,label_final,confidence_final,decision_rule,n_vo
 1560092868506707107,https://www.airbnb.com/rooms/1560092868506707107,single,single_annotator,lived_in,3.0,single_annotator,,,False
 1573156188728756159,https://www.airbnb.com/rooms/1573156188728756159,6+,single_annotator,commercial,3.0,single_annotator,,,False
 1575359258078903646,https://www.airbnb.com/rooms/1575359258078903646,single,single_annotator,lived_in,1.0,single_annotator,,,False
-1577457468109909471,https://www.airbnb.com/rooms/1577457468109909471,2-5,consensus_of_4,commercial,2.6666666666666665,majority_3of4,3,0.75,False
+1577457468109909471,https://www.airbnb.com/rooms/1577457468109909471,2-5,consensus_of_4,commercial,2.25,unanimous,4,1.0,False
 1582289913155279441,https://www.airbnb.com/rooms/1582289913155279441,6+,single_annotator,commercial,3.0,single_annotator,,,False
 1582649261732068060,https://www.airbnb.com/rooms/1582649261732068060,6+,single_annotator,commercial,3.0,single_annotator,,,False
 1590461814615432966,https://www.airbnb.com/rooms/1590461814615432966,single,consensus_of_4,lived_in,3.0,unanimous,4,1.0,False

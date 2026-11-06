@@ -41,7 +41,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 17790822,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/17790822
 17803617,A2,insufficient_evidence,3,insufficient_evidence,none,single,False,https://www.airbnb.com/rooms/17803617
 18005659,A3,lived_in,3,"pictures on the wall (5) and clothes on hangers (4, 3), decorations (look personal) on a wall (6)",free_text,single,False,https://www.airbnb.com/rooms/18005659
-18466531,A1,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/18466531
+18466531,A1,lived_in,2,,none,single,True,https://www.airbnb.com/rooms/18466531
 18466531,A2,lived_in,2,,none,single,True,https://www.airbnb.com/rooms/18466531
 18466531,A3,lived_in,3,"pictures in frames (1), items on a shelf (3), personal items (razor, toothpaste, cone) in the bathroom (5), clothes on hangers (4)",free_text,single,True,https://www.airbnb.com/rooms/18466531
 18466531,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/18466531
@@ -264,7 +264,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 840449754472293778,A4,commercial,3,,none,6+,True,https://www.airbnb.com/rooms/840449754472293778
 843275314483553412,A1,ambiguous_evidence,3,ambiguous_evidence,none,2-5,False,https://www.airbnb.com/rooms/843275314483553412
 844747755852691896,A3,ambiguous_evidence,3,ambiguous_evidence,none,2-5,False,https://www.airbnb.com/rooms/844747755852691896
-844977041953954960,A1,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/844977041953954960
+844977041953954960,A1,lived_in,2,,none,single,True,https://www.airbnb.com/rooms/844977041953954960
 844977041953954960,A2,lived_in,1,few personal items,free_text,single,True,https://www.airbnb.com/rooms/844977041953954960
 844977041953954960,A3,lived_in,1,"some personal items, but not a lot, could also be design",free_text,single,True,https://www.airbnb.com/rooms/844977041953954960
 844977041953954960,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/844977041953954960
@@ -422,7 +422,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1407065732980373677,A2,commercial,3,,none,single,False,https://www.airbnb.com/rooms/1407065732980373677
 1407313611582220559,A2,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/1407313611582220559
 1408729474566890669,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,False,https://www.airbnb.com/rooms/1408729474566890669
-1412445084979341229,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
+1412445084979341229,A1,lived_in,1,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1412445084979341229,A2,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1412445084979341229,A3,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1412445084979341229,A4,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
@@ -491,7 +491,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1560092868506707107,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1560092868506707107
 1573156188728756159,A1,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1573156188728756159
 1575359258078903646,A4,lived_in,1,,none,single,False,https://www.airbnb.com/rooms/1575359258078903646
-1577457468109909471,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/1577457468109909471
+1577457468109909471,A1,commercial,1,,none,2-5,True,https://www.airbnb.com/rooms/1577457468109909471
 1577457468109909471,A2,commercial,2,,none,2-5,True,https://www.airbnb.com/rooms/1577457468109909471
 1577457468109909471,A3,commercial,3,"food box, but in most pictures the apartment looks  commercial",free_text,2-5,True,https://www.airbnb.com/rooms/1577457468109909471
 1577457468109909471,A4,commercial,3,,none,2-5,True,https://www.airbnb.com/rooms/1577457468109909471
