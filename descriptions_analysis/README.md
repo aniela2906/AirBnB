@@ -12,7 +12,6 @@ Do commercially presented listings also *sound* different? The sampled Copenhage
 | `description_features.csv` | Interpretable text features per listing (join on `id`). |
 | `description_features_dictionary.csv` | What each feature column means. |
 | `description_embeddings.csv` | Sentence embeddings per listing (`all-mpnet-base-v2`), input for PCA. |
-| `figures/` | Figures produced by the notebook. |
 
 ## What the notebook does
 
