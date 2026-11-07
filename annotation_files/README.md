@@ -192,7 +192,7 @@ The following disagreement penalties were used:
 | `lived_in` vs. `commercial` | 1.0 |
 | `lived_in` vs. `ambiguous_evidence` | 0.5 |
 | `commercial` vs. `ambiguous_evidence` | 0.5 |
-| `insufficient_evidence` vs. any other label | 0.5 |
+| `insufficient_evidence` vs. any other label | 1.0 |
 
 **Rationale:** A direct disagreement between `lived_in` and `commercial` represents conflicting interpretations of the property.
 
