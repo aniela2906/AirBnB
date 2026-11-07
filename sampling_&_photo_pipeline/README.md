@@ -1,4 +1,4 @@
-# Sampling & photo pipeline
+# Sampling & photo and description pipeline
 
 Reproducible pipeline that (1) draws a stratified random sample of Copenhagen Airbnb listings
 (grouped by host portfolio size), (2) downloads their photos and (3) produces a final sample of
@@ -13,6 +13,7 @@ Reproducible pipeline that (1) draws a stratified random sample of Copenhagen Ai
 | `sample_listings.py` | Step 1: stratified random sample + reserve list. |
 | `download_photos.py` | Step 2: photo download (progress bar, resumable). |
 | `finalize_sample.py` | Step 3: replace unusable listings from the reserve, write final files + annotation sheets. |
+| `scrape_descriptions.py` | Step 4: scrape the full listing descriptions (the Inside Airbnb text is cut at about 500 characters) of the final sample. |
 
 ## Setup
 
@@ -33,6 +34,9 @@ python download_photos.py --limit 5            # test on 5 listings first
 python download_photos.py                      # all 450 (resumable: just run again after a crash)
 python download_photos.py --redo-below 5       # only retry listings that failed / have < 5 photos
 python finalize_sample.py --package            # -> final_sample.csv, final_sample_ids.csv, annotation sheets, zips
+python scrape_descriptions.py --debug-id <id> --headed   # check one listing first
+python scrape_descriptions.py --limit 5 --headed         # small test
+python scrape_descriptions.py                            # all listings of final_sample_ids.csv (resumable)
 ```
 Useful extras: `--ids 527702 --redo-all` redoes single listings; `--debug-id <id> --mode browser --headed`
 compares what each method finds (saved in `DATA_DIR/debug/<id>/`; delete that folder afterwards).
@@ -48,6 +52,7 @@ Run the scripts in a terminal (browser mode does not work inside Jupyter).
 | `annotator_packages/` | `A1..A4_package.zip` (with `--package`): the annotator's 150 listings + sheet + README. **This is what you send to annotators.** |
 | `final_sample.csv`, `final_sample_ids.csv` | Full / slim table incl. host group. **Keep away from annotators.** |
 | `download_log.csv`, `run_manifest.json` | Provenance. |
+| `descriptions_full.jsonl` | Scraped descriptions. Host-written text, may contain names or phone numbers: **do not commit**. |
 
 ## Design
 
