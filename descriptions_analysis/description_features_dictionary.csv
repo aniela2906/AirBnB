@@ -1,0 +1,26 @@
+feature,description
+n_chars,Characters in the description (section headings removed)
+n_words,Words
+n_sentences,Sentences
+n_paragraphs,Paragraphs (blocks separated by a blank line)
+n_sections,"Number of Airbnb section headings (The space, Guest access, ...): structured fields were filled in"
+avg_word_len,Mean word length in characters
+avg_sentence_len,Mean sentence length in words
+exclam_per_100w,Exclamation marks per 100 words
+caps_word_share,Share of words written in ALL CAPS (3+ letters)
+digit_share,Share of characters that are digits
+n_emoji,Number of emoji / symbols
+n_bullet_lines,"Lines that start like a list item (-, *, bullet, 1.)"
+has_contact_info,"1 if the text contains a phone number, e-mail address or URL"
+first_person_sg_per_100w,I / me / my / mine per 100 words (personal voice)
+first_person_pl_per_100w,we / us / our per 100 words
+second_person_per_100w,you / your per 100 words (addressing the guest)
+personal_life_per_100w,Matches per 100 words of the personal_life word list (see LEXICONS in description_nlp.py)
+host_presence_per_100w,Matches per 100 words of the host_presence word list (see LEXICONS in description_nlp.py)
+checkin_logistics_per_100w,Matches per 100 words of the checkin_logistics word list (see LEXICONS in description_nlp.py)
+cleaning_linen_per_100w,Matches per 100 words of the cleaning_linen word list (see LEXICONS in description_nlp.py)
+business_travel_per_100w,Matches per 100 words of the business_travel word list (see LEXICONS in description_nlp.py)
+hotel_words_per_100w,Matches per 100 words of the hotel_words word list (see LEXICONS in description_nlp.py)
+amenity_marketing_per_100w,Matches per 100 words of the amenity_marketing word list (see LEXICONS in description_nlp.py)
+location_transport_per_100w,Matches per 100 words of the location_transport word list (see LEXICONS in description_nlp.py)
+rules_policies_per_100w,Matches per 100 words of the rules_policies word list (see LEXICONS in description_nlp.py)
