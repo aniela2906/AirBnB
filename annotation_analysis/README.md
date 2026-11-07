@@ -48,9 +48,9 @@ The following table presents the distribution of labels across all **600 individ
 
 | Label | Count | Percentage |
 |---|---:|---:|
-| `lived_in` | 277 | 46.2% |
-| `commercial` | 228 | 38.0% |
-| `ambiguous_evidence` | 51 | 8.5% |
+| `lived_in` | 278 | 46.3% |
+| `commercial` | 229 | 38.2% |
+| `ambiguous_evidence` | 49 | 8.2% |
 | `insufficient_evidence` | 44 | 7.3% |
 | **Total** | **600** | **100%** |
 
@@ -60,14 +60,14 @@ All four annotators independently classified the same 50 listings. The vote patt
 
 | Vote pattern | Description | Listings | Percentage |
 |---|---|---:|---:|
-| 4–0 | Unanimous agreement | 28 | 56% |
-| 3–1 | Majority agreement | 11 | 22% |
-| 2–1–1 | Plurality (two annotators agree) | 8 | 16% |
-| 2–2 | Tie between two labels | 2 | 4% |
-| 1–1–1–1 | All four annotators disagree | 1 | 2% |
+| 4–0 | Unanimous agreement | 37 | 74% |
+| 3–1 | Majority agreement | 3 | 6% |
+| 2–1–1 | Plurality (two annotators agree) | 9 | 18% |
+| 2–2 | Tie between two labels | 1 | 2% |
+| 1–1–1–1 | All four annotators disagree | 0 | 0% |
 | **Total** | | **50** | **100%** |
 
-**Key observation:** 78% of shared listings received a label supported by at least three annotators, while 56% achieved unanimous agreement.
+**Key observation:** 80% of shared listings received a label supported by at least three annotators, while 74% achieved unanimous agreement.
 
 #### 1.3 Consensus label distribution
 
@@ -77,35 +77,35 @@ For each shared listing, the label with the highest number of votes was selected
 |---|---:|
 | `lived_in` | 26 |
 | `commercial` | 17 |
-| `ambiguous_evidence` | 1 |
+| `ambiguous_evidence` | 3 |
 | `insufficient_evidence` | 3 |
-| Unresolved | 3 |
+| Unresolved | 1 |
 | **Total** | **50** |
 
-Three listings had no unique winning label and were therefore excluded from label-based analyses.
+One listing had no unique winning label and was therefore excluded from label-based analyses.
 
 | Listing ID | Vote pattern | Reason |
 |---|---|---|
-| `43846413` | 2–2 | Tie between `lived_in` and `ambiguous_evidence` |
-| `567935381950823722` | 2–2 | Tie between `insufficient_evidence` and `commercial` |
-| `748289209679821420` | 1–1–1–1 | All four labels received one vote |
+| `567935381950823722` | 2–2 | Tie between `insufficient_evidence` (A1, A2) and `commercial` (A3, A4) |
 
-These listings remain in the exported dataset with missing final labels, allowing them to be reviewed or adjudicated later.
+This listing remains in the exported dataset with a missing final label, allowing it to be reviewed or adjudicated later.
+
+Additionally, **9 shared listings** received their final label through plurality agreement (2 out of 4 annotators), rather than majority agreement.
 
 #### 1.4 Final dataset distribution
 
-The final dataset contains 450 unique listings, of which **447 have an assigned final label**.
+The final dataset contains 450 unique listings, of which **449 have an assigned final label**.
 
 | Final label | Listings | Percentage of labeled listings |
 |---|---:|---:|
-| `lived_in` | 204 | 45.6% |
-| `commercial` | 174 | 38.9% |
-| `ambiguous_evidence` | 38 | 8.5% |
+| `lived_in` | 204 | 45.4% |
+| `commercial` | 174 | 38.8% |
+| `ambiguous_evidence` | 40 | 8.9% |
 | `insufficient_evidence` | 31 | 6.9% |
-| **Total labeled** | **447** | **100%** |
-| Unresolved (excluded from label-based analysis) | 3 | — |
+| **Total labeled** | **449** | **100%** |
+| Unresolved (excluded from label-based analysis) | 1 | — |
 
-**Key observation:** Most listings were classified as either `lived_in` or `commercial` (84.6% of labeled listings). The remaining 15.4% were classified as ambiguous or having insufficient evidence.
+**Key observation:** Most listings were classified as either `lived_in` or `commercial` (84.2% of labeled listings). The remaining 15.8% were classified as ambiguous or having insufficient evidence.
 
 ### Generated files
 
@@ -120,7 +120,7 @@ The script creates three CSV files inside `datasets/`:
 ***Note:** Airbnb listing IDs can exceed Excel's 15-digit numeric precision. The script preserves IDs as strings and reconstructs damaged IDs from listing URLs when necessary. When opening the generated CSVs in Excel, import the `id` column as text.*
 
 </details>
-  
+
 <details>
 <summary><strong>2. Inter-Annotator Agreement - annotator_agreement.py</strong></summary>
 
