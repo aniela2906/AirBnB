@@ -18,10 +18,13 @@ Consensus rule for the shared pictures: the label with strictly the most votes w
 
 Usage
 -----
-    python 01_create_datasets.py --data-dir . --annotations-dir recoded_annotations --out-dir datasets
-        --data-dir          folder with final_sample_ids.csv
-        --annotations-dir   folder with the four *_recoded.xlsx files (default: same as --data-dir)
+    python create_datasets.py
+
+All paths default to the folder this script is in, so it can be run from anywhere:
+        --data-dir          folder with final_sample_ids.csv (default: this script's folder)
+        --annotations-dir   folder with the four annotator .xlsx files (default: annotations+guide)
         --out-dir           folder for the three CSV files (default: datasets)
+Relative paths given on the command line are read from the folder the terminal is in.
 
 Requires: pandas, numpy, openpyxl  (+ annotation_common.py in the same folder)
 """
@@ -47,6 +50,11 @@ ANNOTATION_FILES = {
     "A4": "annotation_A4.xlsx",
 }
 SHARED_IDS_FILE = "final_sample_ids.csv"
+
+# Default locations, relative to the folder this script is in
+SCRIPT_DIR = Path(__file__).resolve().parent
+DEFAULT_ANNOTATIONS_DIR = SCRIPT_DIR / "annotations+guide"
+DEFAULT_OUT_DIR = SCRIPT_DIR / "datasets"
 
 # Pictures without a single winning label (2-2 tie or 4-way split) are left out of the analysis.
 # To resolve one by hand, add it here, e.g. {"43846413": "lived_in"}, and rerun.
@@ -99,6 +107,10 @@ def load_data(data_dir, annotations_dir):
     check(shared["is_shared"].sum() == 50, "50 pictures are marked as annotated by all annotators")
 
     # ---- annotator files -------------------------------------------------------
+    missing = [fname for fname in ANNOTATION_FILES.values() if not (annotations_dir / fname).exists()]
+    if missing:
+        raise FileNotFoundError(f"Could not find {', '.join(missing)} in {annotations_dir}. "
+                                f"Point the script to the right folder with --annotations-dir.")
     frames = []
     for annotator, fname in ANNOTATION_FILES.items():
         df = pd.read_excel(annotations_dir / fname, dtype={"id": str})
@@ -278,14 +290,16 @@ def build_final_dataset(merged, cons):
 # =============================================================================
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--data-dir", default=".", help="folder with final_sample_ids.csv")
-    parser.add_argument("--annotations-dir", default=None,
-                        help="folder with the four recoded annotator .xlsx files (default: same as --data-dir)")
-    parser.add_argument("--out-dir", default="datasets", help="folder for the three CSV files")
+    parser.add_argument("--data-dir", default=SCRIPT_DIR,
+                        help="folder with final_sample_ids.csv (default: this script's folder)")
+    parser.add_argument("--annotations-dir", default=DEFAULT_ANNOTATIONS_DIR,
+                        help="folder with the four annotator .xlsx files (default: annotations+guide)")
+    parser.add_argument("--out-dir", default=DEFAULT_OUT_DIR,
+                        help="folder for the three CSV files (default: datasets)")
     args = parser.parse_args()
 
     data_dir = Path(args.data_dir)
-    annotations_dir = Path(args.annotations_dir) if args.annotations_dir else data_dir
+    annotations_dir = Path(args.annotations_dir)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     pd.set_option("display.width", 200)
@@ -304,8 +318,8 @@ def main():
     section("DONE - step 1")
     print(f"  Created in {out_dir}:")
     print("    merged_annotations.csv    (600 rows)")
-    print("    consensus_shared_50.csv   (50 rows)   -> input of 02_annotator_agreement.py")
-    print("    final_dataset_450.csv     (450 rows)  -> input of 03_exploratory_analysis.py")
+    print("    consensus_shared_50.csv   (50 rows)   -> input of annotator_agreement.ipynb")
+    print("    final_dataset_450.csv     (450 rows)  -> input of exploratory_analysis.ipynb")
     print("\n  Reminder: IDs are up to 19 digits long. Excel silently rounds numbers beyond 15 digits, so when you\n"
           "  open the CSVs in Excel import the 'id' column as TEXT (Data > From Text/CSV), or just read them with\n"
           "  pandas (dtype={'id': str}). The listing_url column always carries the exact ID.")

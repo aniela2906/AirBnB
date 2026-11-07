@@ -1,0 +1,7 @@
+,Annotator pairs,Share of all pairs (%),Share of disagreeing pairs (%)
+lived in vs commercial,16,5.333333333333334,27.586206896551722
+lived in vs ambiguous evidence,14,4.666666666666667,24.137931034482758
+ambiguous evidence vs commercial,12,4.0,20.689655172413794
+lived in vs insufficient evidence,8,2.666666666666667,13.793103448275861
+commercial vs insufficient evidence,8,2.666666666666667,13.793103448275861
+ambiguous evidence vs insufficient evidence,0,0.0,0.0

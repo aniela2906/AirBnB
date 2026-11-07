@@ -2,7 +2,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 527702,A4,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/527702
 645357,A2,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/645357
 768784,A3,lived_in,2,"there is a toothbrush in the bathroom and some everyday supplies in the kitchen, but it is difficult to say for sure, the decorations are minimal and the bed looks standardized",free_text,2-5,False,https://www.airbnb.com/rooms/768784
-1680610,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1680610
+1680610,A4,lived_in,2,,none,single,False,https://www.airbnb.com/rooms/1680610
 2014616,A1,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/2014616
 2236203,A4,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/2236203
 3504901,A4,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/3504901
@@ -67,14 +67,14 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 24030808,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/24030808
 24030808,A2,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/24030808
 24030808,A3,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/24030808
-24030808,A4,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/24030808
+24030808,A4,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/24030808
 24060593,A2,lived_in,2,,none,2-5,False,https://www.airbnb.com/rooms/24060593
 24576606,A3,lived_in,3,"plushies in the basket (3), drawings on the shelf (2), diploma on the wall and picture collage (6), lego on the shelfs and a plushie on the bed (7)",free_text,single,False,https://www.airbnb.com/rooms/24576606
 24729326,A3,lived_in,3,"cat and cat food bowls (3), personal items (clothes on hangers, shoes) in a closet, pictures collage on the wall (4), decorations on the shelf (12), notes on the fridge, seasonings and everyday items (17)",free_text,single,False,https://www.airbnb.com/rooms/24729326
 24793142,A2,commercial,3,hotel,hotel_hostel_tag,2-5,False,https://www.airbnb.com/rooms/24793142
 24973439,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,False,https://www.airbnb.com/rooms/24973439
 25509436,A1,commercial,1,,none,2-5,True,https://www.airbnb.com/rooms/25509436
-25509436,A2,ambiguous_evidence,3,ambiguous _evidence,none,2-5,True,https://www.airbnb.com/rooms/25509436
+25509436,A2,commercial,3,,none,2-5,True,https://www.airbnb.com/rooms/25509436
 25509436,A3,commercial,3,"no personal items, only minimal necessary products, no visible everyday personal products",free_text,2-5,True,https://www.airbnb.com/rooms/25509436
 25509436,A4,commercial,2,,none,2-5,True,https://www.airbnb.com/rooms/25509436
 25779533,A1,commercial,1,,none,2-5,True,https://www.airbnb.com/rooms/25779533
@@ -123,10 +123,10 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 38888728,A1,commercial,2,,none,2-5,True,https://www.airbnb.com/rooms/38888728
 38888728,A2,commercial,3,,none,2-5,True,https://www.airbnb.com/rooms/38888728
 38888728,A3,commercial,3,"minimal design, only neccesities in the kitchen and bathroom",free_text,2-5,True,https://www.airbnb.com/rooms/38888728
-38888728,A4,commercial,1,,none,2-5,True,https://www.airbnb.com/rooms/38888728
+38888728,A4,commercial,2,,none,2-5,True,https://www.airbnb.com/rooms/38888728
 39432201,A3,commercial,3,hotel,hotel_hostel_tag,2-5,False,https://www.airbnb.com/rooms/39432201
 39602150,A1,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/39602150
-39602150,A2,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/39602150
+39602150,A2,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/39602150
 39602150,A3,lived_in,2,"magnets on the fridge (9), looks like personal items by the desk (7), books on shelfs and cards/notes on the door (3), look like souvenires/personal items in the stand (1)",free_text,single,True,https://www.airbnb.com/rooms/39602150
 39602150,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/39602150
 39636031,A3,commercial,3,"what to do in copenhagen list (7), minimal design, only neccesities, no personal items",free_text,2-5,False,https://www.airbnb.com/rooms/39636031
@@ -147,7 +147,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 43846413,A1,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/43846413
 43846413,A2,ambiguous_evidence,3,ambiguous_evidence,none,2-5,True,https://www.airbnb.com/rooms/43846413
 43846413,A3,ambiguous_evidence,3,ambiguous_evidence,none,2-5,True,https://www.airbnb.com/rooms/43846413
-43846413,A4,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/43846413
+43846413,A4,ambiguous_evidence,3,ambiguous _evidence,none,2-5,True,https://www.airbnb.com/rooms/43846413
 43867532,A1,commercial,1,,none,2-5,True,https://www.airbnb.com/rooms/43867532
 43867532,A2,commercial,3,,none,2-5,True,https://www.airbnb.com/rooms/43867532
 43867532,A3,commercial,2,"no personal items, minimal design",free_text,2-5,True,https://www.airbnb.com/rooms/43867532
@@ -198,7 +198,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 567935381950823722,A4,commercial,3,,none,2-5,True,https://www.airbnb.com/rooms/567935381950823722
 572398909431069495,A4,lived_in,1,,none,2-5,False,https://www.airbnb.com/rooms/572398909431069495
 573607839367135672,A1,lived_in,1,,none,6+,True,https://www.airbnb.com/rooms/573607839367135672
-573607839367135672,A2,commercial,2,,none,6+,True,https://www.airbnb.com/rooms/573607839367135672
+573607839367135672,A2,lived_in,2,,none,6+,True,https://www.airbnb.com/rooms/573607839367135672
 573607839367135672,A3,lived_in,3,"guitar (3)and books (2, 19), fruits in the kitchen (10), toy house and a small gym (21), personal decorations (posters, items in shelfs) (24, 35, 36)",free_text,6+,True,https://www.airbnb.com/rooms/573607839367135672
 573607839367135672,A4,lived_in,3,,none,6+,True,https://www.airbnb.com/rooms/573607839367135672
 573804385008043417,A2,ambiguous_evidence,3,ambiguous_evidence,none,2-5,False,https://www.airbnb.com/rooms/573804385008043417
@@ -208,9 +208,9 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 609361036704599842,A1,commercial,1,,none,single,True,https://www.airbnb.com/rooms/609361036704599842
 609361036704599842,A2,commercial,3,,none,single,True,https://www.airbnb.com/rooms/609361036704599842
 609361036704599842,A3,commercial,3,no personal items,free_text,single,True,https://www.airbnb.com/rooms/609361036704599842
-609361036704599842,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/609361036704599842
+609361036704599842,A4,commercial,3,,none,single,True,https://www.airbnb.com/rooms/609361036704599842
 614281081270497330,A1,commercial,1,,none,single,False,https://www.airbnb.com/rooms/614281081270497330
-615761726120406964,A4,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/615761726120406964
+615761726120406964,A4,lived_in,2,,none,2-5,False,https://www.airbnb.com/rooms/615761726120406964
 625764867560997581,A2,lived_in,1,few personal items,free_text,single,False,https://www.airbnb.com/rooms/625764867560997581
 626051855929314734,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/626051855929314734
 627540275339332090,A1,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/627540275339332090
@@ -240,7 +240,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 721076116173041699,A1,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/721076116173041699
 733233459927380701,A2,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/733233459927380701
 741997872251561788,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/741997872251561788
-748289209679821420,A1,insufficient_evidence,3,insufficient_evidence,none,single,True,https://www.airbnb.com/rooms/748289209679821420
+748289209679821420,A1,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/748289209679821420
 748289209679821420,A2,commercial,2,,none,single,True,https://www.airbnb.com/rooms/748289209679821420
 748289209679821420,A3,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/748289209679821420
 748289209679821420,A4,lived_in,1,,none,single,True,https://www.airbnb.com/rooms/748289209679821420
@@ -291,7 +291,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 907997947568134899,A1,insufficient_evidence,3,insufficient_evidence,none,single,True,https://www.airbnb.com/rooms/907997947568134899
 907997947568134899,A2,insufficient_evidence,3,insufficient_evidence,none,single,True,https://www.airbnb.com/rooms/907997947568134899
 907997947568134899,A3,insufficient_evidence,3,insufficient_evidence,none,single,True,https://www.airbnb.com/rooms/907997947568134899
-907997947568134899,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/907997947568134899
+907997947568134899,A4,insufficient_evidence,3,insufficient_evidence,none,single,True,https://www.airbnb.com/rooms/907997947568134899
 914917555351914281,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/914917555351914281
 915814681343901672,A3,insufficient_evidence,3,insufficient_evidence,none,6+,False,https://www.airbnb.com/rooms/915814681343901672
 915956560036170030,A4,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/915956560036170030
@@ -299,7 +299,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 917461600571935075,A3,ambiguous_evidence,3,ambiguous_evidence,none,single,False,https://www.airbnb.com/rooms/917461600571935075
 917818790163382731,A1,commercial,3,hotel,hotel_hostel_tag,2-5,False,https://www.airbnb.com/rooms/917818790163382731
 920758277391350893,A1,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/920758277391350893
-926719396769092318,A4,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/926719396769092318
+926719396769092318,A4,lived_in,2,,none,single,False,https://www.airbnb.com/rooms/926719396769092318
 928376757874184896,A1,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/928376757874184896
 934483204895972554,A1,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/934483204895972554
 935896139010306850,A2,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/935896139010306850
@@ -423,7 +423,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1407313611582220559,A2,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/1407313611582220559
 1408729474566890669,A1,insufficient_evidence,3,insufficient_evidence,none,2-5,False,https://www.airbnb.com/rooms/1408729474566890669
 1412445084979341229,A1,lived_in,1,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
-1412445084979341229,A2,insufficient_evidence,3,insufficient_evidence,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
+1412445084979341229,A2,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1412445084979341229,A3,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1412445084979341229,A4,lived_in,3,,none,2-5,True,https://www.airbnb.com/rooms/1412445084979341229
 1414334218234551172,A2,insufficient_evidence,3,insufficient_evidence,none,2-5,False,https://www.airbnb.com/rooms/1414334218234551172
@@ -476,7 +476,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1530946359239197295,A3,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/1530946359239197295
 1530946359239197295,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1530946359239197295
 1532631779198507507,A2,ambiguous_evidence,3,ambiguous_evidence,none,single,False,https://www.airbnb.com/rooms/1532631779198507507
-1533363976979197739,A4,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/1533363976979197739
+1533363976979197739,A4,commercial,2,,none,2-5,False,https://www.airbnb.com/rooms/1533363976979197739
 1534925661571155225,A4,lived_in,1,,none,2-5,False,https://www.airbnb.com/rooms/1534925661571155225
 1535047303583511830,A2,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1535047303583511830
 1537131438482207290,A4,lived_in,3,,none,6+,False,https://www.airbnb.com/rooms/1537131438482207290
@@ -504,7 +504,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1605572256732306210,A4,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/1605572256732306210
 1609957656681302104,A3,commercial,2,"the door looks like in a hotel/hostel, but there are toothbrushes (could just be guests)",free_text,6+,False,https://www.airbnb.com/rooms/1609957656681302104
 1620382626873659495,A1,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1620382626873659495
-1620382626873659495,A2,ambiguous_evidence,3,ambiguous_evidence,none,single,True,https://www.airbnb.com/rooms/1620382626873659495
+1620382626873659495,A2,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1620382626873659495
 1620382626873659495,A3,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1620382626873659495
 1620382626873659495,A4,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1620382626873659495
 1626855947499997086,A2,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1626855947499997086
@@ -565,7 +565,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1726264233558630758,A3,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1726264233558630758
 1728233268510168643,A1,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1728233268510168643
 1731001036284648663,A1,insufficient_evidence,3,insufficient_evidence,none,single,False,https://www.airbnb.com/rooms/1731001036284648663
-1731447252794706280,A4,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1731447252794706280
+1731447252794706280,A4,commercial,2,,none,6+,False,https://www.airbnb.com/rooms/1731447252794706280
 1732591811492033388,A4,lived_in,3,,none,2-5,False,https://www.airbnb.com/rooms/1732591811492033388
 1740566630167349098,A1,lived_in,1,,none,2-5,False,https://www.airbnb.com/rooms/1740566630167349098
 1743533030388788394,A1,lived_in,3,,none,single,True,https://www.airbnb.com/rooms/1743533030388788394
@@ -579,7 +579,7 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1755646816375556261,A1,lived_in,3,,none,single,False,https://www.airbnb.com/rooms/1755646816375556261
 1759241761072216978,A4,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1759241761072216978
 1761035344776730350,A1,lived_in,3,,none,6+,True,https://www.airbnb.com/rooms/1761035344776730350
-1761035344776730350,A2,ambiguous_evidence,3,ambiguous_evidence,none,6+,True,https://www.airbnb.com/rooms/1761035344776730350
+1761035344776730350,A2,lived_in,3,,none,6+,True,https://www.airbnb.com/rooms/1761035344776730350
 1761035344776730350,A3,lived_in,3,,none,6+,True,https://www.airbnb.com/rooms/1761035344776730350
 1761035344776730350,A4,lived_in,3,,none,6+,True,https://www.airbnb.com/rooms/1761035344776730350
 1761516529239101069,A1,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1761516529239101069
@@ -598,4 +598,4 @@ id,annotator,label,confidence,notes,note_category,host_group,is_shared,listing_u
 1776463941254926597,A4,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1776463941254926597
 1776734871781627016,A4,commercial,3,,none,2-5,False,https://www.airbnb.com/rooms/1776734871781627016
 1779470951510611589,A2,commercial,2,,none,2-5,False,https://www.airbnb.com/rooms/1779470951510611589
-1781428132805578862,A4,commercial,3,,none,6+,False,https://www.airbnb.com/rooms/1781428132805578862
+1781428132805578862,A4,commercial,2,,none,6+,False,https://www.airbnb.com/rooms/1781428132805578862
