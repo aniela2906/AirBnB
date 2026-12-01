@@ -17,8 +17,11 @@
 ├── annotation_files/
 │   └── Annotation files with annotation guide
 │
+├── descriptions_analysis/
+│   └── Analysis of listing descriptions
+│
 ├── sampling_&_photo_pipeline/
-│   └── Listing sampling and photo collection pipeline
+│   └── Listing sampling and photo/descriptions collection pipeline
 │
 ├── listings_detailed.csv
 │   └── Raw Airbnb listing dataset **TO BE DELETED FROM HERE**
