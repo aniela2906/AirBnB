@@ -4,6 +4,26 @@ Computes, for **every** listing in Inside Airbnb's `listings_detailed.csv`, how 
 food & drink places and attractions are within 500 m, and how far the nearest
 attraction, rail station and metro station are. Uses OpenStreetMap, no API key needed.
 
+## Folder Structure
+
+```text
+├── data/
+│   ├── raw/
+│   │   └── Input datasets and cached OSM data
+│   └── processed/
+│       └── Generated geographical features
+│
+├── src/
+│   └── build_map_features.py
+│       └── OSM feature extraction pipeline
+│
+├── requirements.txt
+│   └── Python dependencies
+│
+└── README.md
+    └── Folder documentation
+```
+
 ## Run
 ```bash
 pip install -r requirements.txt
@@ -27,16 +47,24 @@ Distances are computed in EPSG:25832 (metres). The radius is the single constant
 ## Reproducibility
 - OSM POIs are downloaded once and **cached in `data/raw/osm_pois.gpkg`**, with
   `osm_pois_meta.json` (retrieval timestamp, tags, versions). **Commit both files.**
-  Teammates then get identical results without re-downloading.
+  This allows the same OSM data to be reused without re-downloading,
+  supporting reproducibility when the same listing dataset and
+  software versions are used.
 - Re-download only on purpose: `python src/build_map_features.py --refresh`.
 - Optional: set `OSM_SNAPSHOT_DATE` in the script to pin OSM to a date.
 - Inside Airbnb scrape date used: 25 September, 2026
 
 ## Methodological notes
-- Airbnb blurs coordinates by up to ~150 m. 500 m is large enough that this does not distort counts much.
+- Airbnb listing coordinates are approximate and may be displaced
+  by up to 150 m for privacy reasons. Although a 500 m radius
+  reduces sensitivity to this uncertainty, POI counts and distance
+  measurements should still be interpreted cautiously.
 - Food & drink is an amenity-density measure (general urban activity), not a direct tourism measure.
 - OSM completeness varies, especially for small cafes and minor attractions. A POI mapped as both a node and a building could rarely be double counted.
-- Bus stops are deliberately excluded: coverage in Copenhagen is near-universal, OSM has no service frequency, and differences are below the coordinate blur. Public transport access is measured by rail and metro only.
+- Bus stops are deliberately excluded due to their widespread
+  coverage in Copenhagen and the lack of service frequency
+  information in OSM. Public transport accessibility is therefore
+  measured using rail and metro stations only.
 - Metro stations are identified via OSM `station=subway` / `subway=yes`; the script stops if none are found and warns if fewer than 20 are found.
 
 ## Data sources and credits
