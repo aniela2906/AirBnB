@@ -1,3 +1,32 @@
+# Predictive Modelling and SHAP Analysis
+
+This folder contains the XGBoost modelling pipeline and SHAP 
+analysis used to identify the features that distinguish lived-in 
+and commercially presented Airbnb listings.
+
+## Folder Structure
+
+```text
+├── XG_Boost/
+│   └── XGBoost model training, evaluation and SHAP analysis
+│
+└── README.md
+    └── Folder documentation
+```
+
+## Dataset Preparation
+
+The dataset `450_listings_with_PCA_and_NLP.csv` is not included 
+in this repository due to privacy concerns.
+
+To reproduce the modelling results, run the 
+[merging_datasets_for_SHAP.ipynb](../EDA/merging_datasets_for_SHAP.ipynb) 
+notebook located in the `EDA/` folder to prepare the input dataset.
+
+Place the generated dataset in the `model/` directory before 
+running the XGBoost modelling pipeline.
+
+
 ### Dataset overview
 
 The final dataset, `450_listings_with_PCA_and_NLP.csv`, contains **450 listings and 77 columns**.
