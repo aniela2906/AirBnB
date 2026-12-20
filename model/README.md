@@ -23,7 +23,7 @@ To reproduce the modelling results, run the
 [merging_datasets_for_SHAP.ipynb](../EDA/merging_datasets_for_SHAP.ipynb) 
 notebook located in the `EDA/` folder to prepare the input dataset.
 
-Place the generated dataset in the `model/` directory before 
+Place the generated dataset in the `model/XG_Boost/` directory before 
 running the XGBoost modelling pipeline.
 
 
@@ -55,7 +55,7 @@ PCA was applied to reduce dimensionality while retaining variation in the descri
 | 30 | 66.82% |
 
 **Decision:** We exported 20 principal components, reducing the original embedding dimensionality by approximately 97.4%.  
-Downstream XGBoost analysis will compare **10, 15 and 20 components** to evaluate whether additional semantic information improves predictive performance.
+Downstream XGBoost analysis compared in an exploratory check **10, 15 and 20 components** to evaluate whether additional semantic information improves predictive performance.
 
 ### Missing embeddings
 
