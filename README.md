@@ -242,15 +242,20 @@ instructions are provided in the corresponding README.
 
 ## Reproducibility Note
 
-Due to privacy concerns, raw Airbnb datasets,
-downloaded listing photographs and selected
-intermediate datasets, including the final modelling
-dataset, are excluded from the repository.
+In accordance with [Inside Airbnb's Data Policies](https://insideairbnb.com/data-policies/),
+which discourage the republication of their datasets,
+and to minimise privacy risks, raw Airbnb data and
+selected derived datasets are not included in this repository.
 
-All necessary scripts, notebooks, annotation sheets
-and documentation are provided to reconstruct the
-datasets and reproduce the analysis locally.
+Additionally, [Airbnb's Terms of Service](https://www.airbnb.com/help/article/2908) (Sections 24.8) 
+restrict the distribution and public display
+of platform content, including listing photographs,
+without appropriate authorisation. Therefore, downloaded
+listing photographs are not included in this repository.
 
-Each folder contains documentation describing its
-purpose, required inputs, generated outputs and
-execution instructions.
+*The provided scripts, notebooks, annotation sheets and
+documentation allow the datasets to be reconstructed
+locally and the analysis to be reproduced.*
+
+**Each folder contains documentation describing its purpose,
+required inputs, generated outputs and execution instructions.**
