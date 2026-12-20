@@ -53,7 +53,7 @@ geographical features extracted from OpenStreetMap.
 - `final_sample_ids.csv`
 - `run_manifest.json`
 - `download_log.csv`
-- Completed annotation sheets and annotation guidelines
+- Completed annotation sheets 
 - Generated results and visualisations
 
 **Do not commit:**
