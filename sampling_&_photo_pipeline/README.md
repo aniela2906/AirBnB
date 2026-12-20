@@ -78,10 +78,19 @@ Run the scripts in a terminal (browser mode does not work inside Jupyter).
   sampled ids. For exact reproduction also freeze your environment: `pip freeze > requirements-lock.txt`.
 * Photo downloads depend on the network and on Airbnb, so they are **not** deterministic. The download log
   and `final_sample_ids.csv` are therefore part of the record: commit them to pin the final sample.
-
-* Although [Airbnb's Terms of Service](https://www.airbnb.com/help/article/2908) (Sections 11.1) restrict automated data collection,
+  
+### Ethical and Legal Considerations
+Although [Airbnb's Terms of Service](https://www.airbnb.com/help/article/2908) (Sections 11.1) restrict automated data collection,
 European copyright legislation provides exceptions for text and data mining
 conducted for scientific research under Article 3 of
 [Directive (EU) 2019/790](https://eur-lex.europa.eu/eli/dir/2019/790/oj),
 implemented in Denmark through Section 11 c of the
-[Danish Copyright Act](https://www.retsinformation.dk/eli/lta/2023/1093).
+[Danish Copyright Act](https://www.retsinformation.dk/eli/lta/2023/1093).  
+*This project was conducted for non-commercial academic
+purposes as part of the Data in the Wild course at the
+IT University of Copenhagen (ITU), a public research
+university falling within the definition of a research
+organisation under Article 2(1) of Directive (EU) 2019/790. In line with the data security considerations outlined in Article 3(2),
+all collected photographs and full listing descriptions were stored locally on hard drives, with access restricted to the four members of
+the research group.*
+
