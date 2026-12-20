@@ -83,9 +83,6 @@ Download the detailed Copenhagen listings dataset from
 The dataset used in this project corresponds to the
 25 September 2026 release.
 
-The original dataset is not included in this repository
-due to privacy concerns.
-
 ### 2. Listing sampling and photo collection
 
 Folder: [sampling_&_photo_pipeline](./sampling_%26_photo_pipeline/)
@@ -209,11 +206,9 @@ The final modelling dataset is:
 | NLP style features | 25 |
 | **Total** | **77** |
 
-The dataset contains 450 listings and is not included
-in the repository due to privacy concerns.
-
-It must be reconstructed locally before running the
-final modelling notebook.
+The final modelling dataset contains 450 listings
+and 77 columns. It must be reconstructed locally
+before running the final modelling notebook.
 
 ### 9. Predictive modelling and SHAP analysis
 
@@ -242,17 +237,20 @@ This stage includes:
 Detailed model settings, dependencies and execution
 instructions are provided in the corresponding README.
 
-## Reproducibility Note
-
-Raw Airbnb data, downloaded photographs and selected
-intermediate datasets are excluded from the repository
-due to privacy concerns.
-
-The provided scripts, notebooks, annotation sheets and
-documentation allow the datasets to be reconstructed
-locally.
-
-Each folder contains documentation describing its purpose,
-required inputs, generated outputs and execution instructions.
 
 </details>
+
+## Reproducibility Note
+
+Due to privacy concerns, raw Airbnb datasets,
+downloaded listing photographs and selected
+intermediate datasets, including the final modelling
+dataset, are excluded from the repository.
+
+All necessary scripts, notebooks, annotation sheets
+and documentation are provided to reconstruct the
+datasets and reproduce the analysis locally.
+
+Each folder contains documentation describing its
+purpose, required inputs, generated outputs and
+execution instructions.
