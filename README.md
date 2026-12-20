@@ -29,9 +29,6 @@
 ├── sampling_&_photo_pipeline/
 │   └── Listing sampling, photo collection and description extraction
 │
-├── listings_detailed.csv
-│   └── Raw Inside Airbnb listing dataset (to be removed)
-│
 ├── .gitignore
 │   └── Files and directories excluded from version control
 │
