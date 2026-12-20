@@ -9,39 +9,58 @@
 
 ```text
 ├── EDA/
-│   └── Exploratory data analysis 
+│   └── Exploratory data analysis of Airbnb listings
 │
 ├── airbnb-osm-features/
-│   └── OpenStreetMap features collection for sampled listings (from sampling_&_photo_pipeline)
+│   └── Collection and analysis of geographical features using OpenStreetMap
 │
-├── annotation_files/
-│   └── Annotation files with annotation guide
+├── annotation_analysis/
+│   └── Analysis of photo-based annotations and inter-annotator agreement
+│
+├── annotations+guide/
+│   └── Manual annotation files and annotation guidelines
 │
 ├── descriptions_analysis/
-│   └── Analysis of listing descriptions
+│   └── Textual analysis of Airbnb listing descriptions
+│
+├── model/
+│   └── Predictive modelling and model evaluation
 │
 ├── sampling_&_photo_pipeline/
-│   └── Listing sampling and photo/descriptions collection pipeline
+│   └── Listing sampling, photo collection and description extraction
 │
 ├── listings_detailed.csv
-│   └── Raw Airbnb listing dataset **TO BE DELETED FROM HERE**
+│   └── Raw Inside Airbnb listing dataset (to be removed)
+│
+├── .gitignore
+│   └── Files and directories excluded from version control
 │
 └── README.md
     └── Project documentation
 ```
 
-## What to commit, what not
+## Data and Reproducibility
 
-**Commit:** the scripts, `final_sample_ids.csv`, `run_manifest.json`, `download_log.csv`, the filled-in annotation
-sheets. **Do not commit:** the Inside Airbnb data (check its licence/attribution terms and let others download it
-themselves) or the photos (they belong to the hosts and can show private homes and people).
+The project uses publicly available listing data from Inside Airbnb,
+combined with manual photo annotations, listing descriptions and
+geographical features extracted from OpenStreetMap.
 
-## Notes and caveats
+- Inside Airbnb: https://insideairbnb.com/get-the-data/
+- OpenStreetMap: https://www.openstreetmap.org/
 
-* There is no official Airbnb API for photos. `--mode all` / `--mode browser` read public listing pages, which is a
-  grey area in Airbnb's terms of service: keep the delays, do not parallelise, use the data for research only.
-* `availability_365` is the calendar the host leaves open, not occupancy. Consider the occupancy/revenue
-  estimates in the detailed file as an additional (model-based) behavioural measure.
-* The 6+ group contains few hosts, so its listings are clustered by host; use host-clustered standard errors
-  (cluster on `host_id`) in the analysis.
-* Airbnb listing coordinates (latitude and longitude) are approximate rather than exact, as Airbnb obscures property locations for guest privacy and security.
+  
+## What to Commit, What Not
+
+**Commit:**
+- Analysis scripts and Jupyter notebooks
+- `final_sample_ids.csv`
+- `run_manifest.json`
+- `download_log.csv`
+- Completed annotation sheets and annotation guidelines
+- Generated results and visualisations
+
+**Do not commit:**
+- Raw Inside Airbnb datasets
+- Downloaded Airbnb listing photographs
+- Temporary files and notebook checkpoints
+- Local environment files
