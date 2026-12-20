@@ -8,7 +8,7 @@ based on their photographs.
 
 ```text
 ├── Annotation Guide.pdf
-│   └── PDF version of the annotation guidelines
+│   └── Annotation guidelines
 │
 ├── annotation_A1.xlsx
 │   └── Annotations from Annotator 1
