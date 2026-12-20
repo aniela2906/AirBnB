@@ -1,0 +1,13 @@
+Feature set,n_columns,XGB AUC,XGB SD,LogReg AUC,LogReg SD
+Operational (all),41,0.901,0.036,0.864,0.049
+Geographic (all),18,0.7,0.056,0.679,0.061
+Linguistic (writing + PC10),35,0.8,0.049,0.811,0.04
+  Host portfolio,6,0.859,0.041,0.816,0.037
+  Listing characteristics,30,0.818,0.055,0.833,0.053
+  Availability,5,0.798,0.057,0.783,0.062
+  Writing features,25,0.78,0.052,0.775,0.045
+  Embeddings (PC1-10),10,0.775,0.049,0.804,0.046
+Operational + geographic,59,0.903,0.035,0.842,0.058
+  + writing features,84,0.909,0.031,0.845,0.048
+  + PC10,69,0.898,0.037,0.847,0.059
+All three groups,94,0.901,0.036,0.84,0.052
