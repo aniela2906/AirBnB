@@ -148,6 +148,9 @@ information.
 An additional geographic comparison evaluates coordinates and
 neighbourhood information separately from OSM surroundings.
 
+As a reference, the same model is also trained on randomly
+shuffled labels (all three groups combined), which gives an AUC of about 0.49.
+
 ## SHAP Analysis
 
 A final XGBoost model is trained on all 378 labelled listings

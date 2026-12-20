@@ -23,7 +23,7 @@ To reproduce the modelling results, run the
 [merging_datasets_for_SHAP.ipynb](../EDA/merging_datasets_for_SHAP.ipynb) 
 notebook located in the `EDA/` folder to prepare the input dataset.
 
-Place the generated dataset in the `model/` directory before 
+Place the generated dataset in the `model/XG_Boost/` directory before 
 running the XGBoost modelling pipeline.
 
 
